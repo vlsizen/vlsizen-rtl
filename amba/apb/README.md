@@ -19,7 +19,7 @@ make lint    # Verilator lint
 | `0x00` | REG0 | RW | |
 | `0x04` | REG1 | RW | used for the PSTRB test |
 | `0x08` | REG2 | RW | |
-| `0x0C` | REG3 | RW | slow register: 2 wait states |
+| `0x0C` | REG3 | RW | slow register: 2 wait states; read data appears only when `PREADY = 1` |
 | `0x10` | ID | RO | `0xA9B0_2026`; writing to it gives PSLVERR |
 | other | — | — | PSLVERR |
 
@@ -38,7 +38,7 @@ Data is saved only at the clock edge where all of these are true.
 | 1 | Write REG0 = `DEADBEEF` | `wr_en` pulse, `reg0` changes | 45–65 ns |
 | 2 | Read REG0 | `PRDATA = DEADBEEF` while `PREADY = 1` | 75–95 ns |
 | 3 | Write REG3 (slow) | `PREADY` low 2 cycles, `wait_cnt` 0→1→2 | 105–145 ns |
-| 4 | Read REG3 (slow) | same wait, then `PRDATA = 12345678` | 155–195 ns |
+| 4 | Read REG3 (slow) | `PRDATA = 0` during the wait, then `12345678` together with `PREADY = 1` | 155–195 ns |
 | 5 | `PSTRB = 0001` on REG1 | `FFFFFFFF` → `FFFFFFAA` | 205–285 ns |
 | 6 | Read ID | `PRDATA = A9B02026` | 295–315 ns |
 | 7 | Write ID | `PSLVERR = 1`, ID unchanged | 325–375 ns |

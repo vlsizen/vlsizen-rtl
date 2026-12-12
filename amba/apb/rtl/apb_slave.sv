@@ -149,6 +149,8 @@ module apb_slave #(
     // 6. READ - combinational mux. The master samples PRDATA
     //    at the clock edge where PREADY = 1.
     //    Drive 0 when not reading, so the bus is clean in the waves.
+    //    REG3 acts like a slow peripheral (memory, CDC register, FIFO):
+    //    its data shows up only in the last access cycle (PREADY = 1).
     // ------------------------------------------------------------
     always_comb begin
         PRDATA = '0;
@@ -157,7 +159,7 @@ module apb_slave #(
                 ADDR_REG0: PRDATA = reg0;
                 ADDR_REG1: PRDATA = reg1;
                 ADDR_REG2: PRDATA = reg2;
-                ADDR_REG3: PRDATA = reg3;
+                ADDR_REG3: PRDATA = (access_phase && PREADY) ? reg3 : '0;  // slow
                 ADDR_ID:   PRDATA = ID_VALUE;
                 default:   PRDATA = '0;
             endcase
