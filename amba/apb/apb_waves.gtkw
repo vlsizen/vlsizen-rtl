@@ -1,0 +1,51 @@
+[*] VLSIZEN - APB Video 1 : saved GTKWave view
+[dumpfile] "apb_waves.vcd"
+[savefile] "apb_waves.gtkw"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-24.000000 40000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 250
+@200
+-Test number
+@24
+tb_apb_slave.test_no[7:0]
+@200
+-Global
+@28
+tb_apb_slave.PCLK
+tb_apb_slave.PRESETn
+@200
+-Master -> Slave
+@28
+tb_apb_slave.PSEL
+tb_apb_slave.PENABLE
+tb_apb_slave.PWRITE
+@22
+tb_apb_slave.PADDR[7:0]
+tb_apb_slave.PWDATA[31:0]
+@28
+tb_apb_slave.PSTRB[3:0]
+@200
+-Slave -> Master
+@28
+tb_apb_slave.PREADY
+tb_apb_slave.PSLVERR
+@22
+tb_apb_slave.PRDATA[31:0]
+@200
+-Inside the slave
+@28
+tb_apb_slave.dut.access_phase
+tb_apb_slave.dut.wr_en
+@24
+tb_apb_slave.dut.wait_cnt[3:0]
+@22
+tb_apb_slave.dut.reg0[31:0]
+tb_apb_slave.dut.reg1[31:0]
+tb_apb_slave.dut.reg3[31:0]
+[pattern_trace] 1
+[pattern_trace] 0

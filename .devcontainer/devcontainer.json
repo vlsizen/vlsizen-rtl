@@ -1,0 +1,23 @@
+{
+  "name": "VLSIZEN RTL",
+  "build": { "dockerfile": "Dockerfile" },
+
+  // Small desktop you open in the browser, so GTKWave (a GUI app) works
+  // inside the container. Open http://localhost:6080 , password: vscode
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Desktop (GTKWave)", "onAutoForward": "notify" }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "mshr-h.veriloghdl",
+        "lramseyer.vaporview"
+      ]
+    }
+  }
+}

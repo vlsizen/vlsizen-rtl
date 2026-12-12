@@ -1,0 +1,12 @@
+# Simulation outputs
+*_sim
+*.vcd
+*.fst
+sim.log
+obj_dir/
+
+# Never commit video / slide files
+*.mp4
+*.mkv
+*.pptx
+*.pdf
