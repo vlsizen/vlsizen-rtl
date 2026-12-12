@@ -26,7 +26,7 @@ Coming soon.
 ### 1. GitHub Codespaces (nothing to install)
 
 Click **Code → Codespaces → Create codespace**. The tools are already installed.
-Run `make sim` in the terminal.
+Run `make sim` in the terminal (from the repo root, or inside `amba/apb/`).
 To see waves, use either:
 - **In VS Code:** open the `.vcd` file. The VaporView extension shows it.
 - **GTKWave:** open the **Ports** tab, then open port **6080** in the browser (password `vscode`). Run `make waves` in the terminal; GTKWave opens on that desktop.
@@ -52,7 +52,7 @@ brew install icarus-verilog verilator make
 brew install --cask gtkwave
 ```
 
-Then go into a topic folder (for example `amba/apb/`) and run:
+Then, from the repo root (or inside a topic folder such as `amba/apb/`), run:
 
 ```bash
 make sim     # compile + run, prints PASS/FAIL
