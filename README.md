@@ -11,7 +11,11 @@ Clone it, run it, break it, learn from it.
 An APB slave with wait states, PSTRB and PSLVERR, plus a self-checking testbench.
 Includes the register map, the test list with GTKWave time windows, and interview questions with answers.
 
-#### AHB / AXI
+#### AHB ([`amba/ahb/`](amba/ahb/))
+An AHB-Lite slave (small memory) with wait states and byte/halfword writes, plus a pipelined testbench master.
+Part 1: address/data phase pipelining, HREADY, HSIZE. Part 2 (bursts, ERROR response): coming soon.
+
+#### AXI
 Coming soon.
 
 ## Tools

@@ -1,0 +1,94 @@
+[*] VLSIZEN - AHB Video 1 (Part 1) : saved GTKWave view
+[dumpfile] "ahb_waves.vcd"
+[savefile] "ahb_waves.gtkw"
+[timestart] 0
+[size] 1600 1000
+[pos] -1 -1
+*-24.000000 40000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 250
+@200
+-Test number
+@24
+tb_ahb_slave.test_no[7:0]
+@200
+-Global
+@28
+tb_ahb_slave.HCLK
+tb_ahb_slave.HRESETn
+@200
+-Address phase (master)
+@28
+tb_ahb_slave.HTRANS[1:0]
+tb_ahb_slave.HWRITE
+@22
+tb_ahb_slave.HADDR[31:0]
+@28
+tb_ahb_slave.HSIZE[2:0]
+@200
+-Decoder: HSEL (address phase)
+@28
+tb_ahb_slave.HSEL_s1
+tb_ahb_slave.HSEL_s2
+@200
+-Data phase (master)
+@22
+tb_ahb_slave.HWDATA[31:0]
+@200
+-Slaves into the mux
+@28
+tb_ahb_slave.HREADYOUT_s1
+tb_ahb_slave.HREADYOUT_s2
+@22
+tb_ahb_slave.HRDATA_s1[31:0]
+tb_ahb_slave.HRDATA_s2[31:0]
+@200
+-Mux: select = HSEL saved (data phase)
+@28
+tb_ahb_slave.mux_sel[1:0]
+tb_ahb_slave.HREADY
+tb_ahb_slave.HRESP
+@22
+tb_ahb_slave.HRDATA[31:0]
+@200
+-Inside slave 1 (our memory)
+@28
+tb_ahb_slave.dut.addr_phase_valid
+tb_ahb_slave.dut.dph_valid
+tb_ahb_slave.dut.dph_write
+@22
+tb_ahb_slave.dut.dph_addr[5:0]
+@28
+tb_ahb_slave.dut.dph_size[2:0]
+tb_ahb_slave.dut.dph_slow
+@24
+tb_ahb_slave.dut.wait_cnt[3:0]
+@28
+tb_ahb_slave.dut.dph_lanes[3:0]
+tb_ahb_slave.dut.wr_en
+tb_ahb_slave.dut.rd_en
+@200
+-Slave 1 memory words
+@22
+tb_ahb_slave.s1_mem_00[31:0]
+tb_ahb_slave.s1_mem_04[31:0]
+tb_ahb_slave.s1_mem_08[31:0]
+tb_ahb_slave.s1_mem_10[31:0]
+tb_ahb_slave.s1_mem_20[31:0]
+@200
+-Inside slave 2 (test 6)
+@28
+tb_ahb_slave.dut2.addr_phase_valid
+tb_ahb_slave.dut2.dph_valid
+tb_ahb_slave.dut2.dph_write
+@22
+tb_ahb_slave.dut2.dph_addr[5:0]
+@28
+tb_ahb_slave.dut2.wr_en
+tb_ahb_slave.dut2.rd_en
+@22
+tb_ahb_slave.s2_mem_04[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
