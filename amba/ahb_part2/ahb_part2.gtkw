@@ -1,0 +1,61 @@
+[*] VLSIZEN - AHB Video 2 (Part 2) : saved GTKWave view
+[dumpfile] "ahb_part2.vcd"
+[savefile] "ahb_part2.gtkw"
+[timestart] 0
+[size] 1600 1000
+[pos] -1 -1
+*-24.000000 40000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 250
+@200
+-Test number
+@24
+tb_ahb_part2.test_no[7:0]
+@200
+-Global
+@28
+tb_ahb_part2.HCLK
+@28
+tb_ahb_part2.HRESETn
+@200
+-Address phase (master)
+@820
+tb_ahb_part2.htrans_txt[47:0]
+@22
+tb_ahb_part2.HADDR[31:0]
+@28
+tb_ahb_part2.HBURST[2:0]
+@28
+tb_ahb_part2.HWRITE
+@200
+-Data phase
+@22
+tb_ahb_part2.HWDATA[31:0]
+@22
+tb_ahb_part2.HRDATA[31:0]
+@28
+tb_ahb_part2.HREADY
+@28
+tb_ahb_part2.HRESP
+@200
+-Decoder: HSEL
+@28
+tb_ahb_part2.HSEL_s1
+@28
+tb_ahb_part2.HSEL_def
+@200
+-Mux: saved select
+@28
+tb_ahb_part2.bus.mux_sel[2:0]
+@28
+tb_ahb_part2.HREADYOUT_s1
+@28
+tb_ahb_part2.HREADYOUT_def
+@200
+-Default slave
+@28
+tb_ahb_part2.sdef.bad_access
+@28
+tb_ahb_part2.sdef.state[1:0]

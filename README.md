@@ -13,7 +13,10 @@ Includes the register map, the test list with GTKWave time windows, and intervie
 
 #### AHB ([`amba/ahb/`](amba/ahb/))
 An AHB-Lite slave (small memory) with wait states and byte/halfword writes, plus a pipelined testbench master.
-Part 1: address/data phase pipelining, HREADY, HSIZE. Part 2 (bursts, ERROR response): coming soon.
+Part 1: address/data phase pipelining, HREADY, HSIZE.
+
+#### AHB Part 2 ([`amba/ahb_part2/`](amba/ahb_part2/))
+Bursts (INCR, WRAP, BUSY), the two-cycle ERROR response, and the bus: decoder, registered mux and default slave.
 
 #### AXI
 Coming soon.

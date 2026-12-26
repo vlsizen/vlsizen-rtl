@@ -3,7 +3,7 @@
 An AHB-Lite slave (a 64-byte memory) with wait states and byte/halfword writes, plus a **pipelined** testbench master that checks every transfer.
 
 Part 1 covers single transfers, the address/data phase pipeline, wait states and HSIZE.
-Part 2 adds bursts (HBURST, SEQ, WRAP), the two-cycle ERROR response, and the bus around many slaves.
+[Part 2](../ahb_part2/) adds bursts (HBURST, SEQ, WRAP), the two-cycle ERROR response, and the bus around many slaves.
 
 > **Names:** this code says **master / slave**. Newer Arm documents (AMBA 5) say *manager / subordinate*. Both mean the same thing.
 
