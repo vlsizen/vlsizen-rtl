@@ -1,0 +1,75 @@
+[*] VLSIZEN - AHB-to-APB bridge : saved GTKWave view
+[dumpfile] "ahb_apb_bridge.vcd"
+[savefile] "ahb_apb_bridge.gtkw"
+[timestart] 0
+[size] 1600 1000
+[pos] -1 -1
+*-24.000000 40000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 250
+@200
+-Test number
+@24
+tb_ahb_apb_bridge.test_no[7:0]
+@200
+-Clock and reset
+@28
+tb_ahb_apb_bridge.HCLK
+@28
+tb_ahb_apb_bridge.HRESETn
+@200
+-AHB: address phase
+@820
+tb_ahb_apb_bridge.htrans_txt[47:0]
+@22
+tb_ahb_apb_bridge.HADDR[31:0]
+@28
+tb_ahb_apb_bridge.HWRITE
+@28
+tb_ahb_apb_bridge.HSIZE[2:0]
+@200
+-AHB: data phase
+@22
+tb_ahb_apb_bridge.HWDATA[31:0]
+@22
+tb_ahb_apb_bridge.HRDATA[31:0]
+@28
+tb_ahb_apb_bridge.HREADY
+@28
+tb_ahb_apb_bridge.HRESP
+@200
+-Bridge
+@28
+tb_ahb_apb_bridge.bridge.start
+@820
+tb_ahb_apb_bridge.state_txt[47:0]
+@200
+-APB
+@28
+tb_ahb_apb_bridge.PSEL
+@28
+tb_ahb_apb_bridge.PENABLE
+@22
+tb_ahb_apb_bridge.PADDR[31:0]
+@28
+tb_ahb_apb_bridge.PWRITE
+@22
+tb_ahb_apb_bridge.PWDATA[31:0]
+@28
+tb_ahb_apb_bridge.PSTRB[3:0]
+@22
+tb_ahb_apb_bridge.PRDATA[31:0]
+@28
+tb_ahb_apb_bridge.PREADY
+@28
+tb_ahb_apb_bridge.PSLVERR
+@200
+-Peripherals
+@28
+tb_ahb_apb_bridge.PSEL_1
+@28
+tb_ahb_apb_bridge.PSEL_2
+@22
+tb_ahb_apb_bridge.p1.reg0[31:0]

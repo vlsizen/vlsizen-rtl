@@ -18,6 +18,9 @@ Part 1: address/data phase pipelining, HREADY, HSIZE.
 #### AHB Part 2 ([`amba/ahb_part2/`](amba/ahb_part2/))
 Bursts (INCR, WRAP, BUSY), the two-cycle ERROR response, and the bus: decoder, registered mux and default slave.
 
+#### AHB-to-APB bridge ([`amba/ahb_apb_bridge/`](amba/ahb_apb_bridge/))
+A slave on AHB and the master on APB: wait states, PSTRB, bursts and the two-cycle ERROR. Reuses the blocks from the episodes above.
+
 #### AXI
 Coming soon.
 
